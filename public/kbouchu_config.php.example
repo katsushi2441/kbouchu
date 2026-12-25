@@ -1,0 +1,16 @@
+<?php
+/** Kurage 防虫管理台帳 の設定。このファイルを kbouchu_config.php という名前で、kbouchu.php と同じ場所に置く。 */
+define('BC_ORG_NAME', '株式会社サンプル防虫');          // 画面と報告書に出す会社の名前
+define('BC_ORG_TEL', '');                               // 報告書に出す電話番号
+define('BC_ORG_REG', '');                               // 報告書に出す登録の番号など（書いたとおりに出す。空なら出さない）
+define('BC_PASS', '');                                  // 事務の合言葉。長いものを決めて書く（空のままでは入れない）
+define('BC_PASS_FIELD', '');                            // 現場の合言葉。事務と別のものにする（空なら、現場の入口は無い）
+
+// AI（MCP）の窓口。空なら窓口は閉じている（docs/02_ai_mcp.md）
+define('BC_API_TOKEN', '');
+// 写真・図面・PDF の1ファイルの大きさの上限（MB）。サーバーの upload_max_filesize と post_max_size もあわせて確かめる
+define('BC_FILE_MAX_MB', 10);
+// 画面の色（初めは #3f5aa6）
+// define('BC_BRAND_COLOR', '#3f5aa6');
+// データの置き場（初めは kbouchu.php と同じ場所の kbouchu_data/。公開フォルダの外に置けるなら、そのほうが安全）
+// define('BC_DATA_DIR', __DIR__ . '/kbouchu_data');

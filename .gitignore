@@ -1,0 +1,6 @@
+outputs/
+*.sqlite
+kbouchu_data/
+public/kbouchu_config.php
+__pycache__/
+.env
